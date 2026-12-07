@@ -1,0 +1,8 @@
+# Original proposal document (kept local, not published)
+*.pdf
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/

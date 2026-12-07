@@ -1,0 +1,849 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Small Hydro, Big Impact | Replacing Fossil Fuels with Small Hydroelectric Generators</title>
+  <meta name="description" content="A student proposal to the U.S. Department of Energy: install small hydroelectric generators in existing waterways and infrastructure to replace the burning of fossil fuels.">
+  <meta name="theme-color" content="#082f49">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Small Hydro, Big Impact">
+  <meta property="og:description" content="Using small hydroelectric generators to replace the burning of fossil fuels. A proposal to the U.S. Department of Energy.">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700;800&family=Work+Sans:wght@400;500;600&display=swap">
+  <link rel="preload" as="image" href="images/hero-micro-hydro-intake-1920.webp" imagesrcset="images/hero-micro-hydro-intake-960.webp 960w, images/hero-micro-hydro-intake-1920.webp 1920w" imagesizes="100vw">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- Icon sprite (Lucide-style, 24×24 stroke icons) -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+    <symbol id="i-brand" viewBox="0 0 24 24"><path d="M12 22a7 7 0 0 0 7-7c0-2-1-3.9-3-5.5s-3.5-4-4-6.5c-.5 2.5-2 4.9-4 6.5C6 11.1 5 13 5 15a7 7 0 0 0 7 7z"/><path d="M12.8 11 10.5 15h3l-2.3 4"/></symbol>
+    <symbol id="i-droplet" viewBox="0 0 24 24"><path d="M12 22a7 7 0 0 0 7-7c0-2-1-3.9-3-5.5s-3.5-4-4-6.5c-.5 2.5-2 4.9-4 6.5C6 11.1 5 13 5 15a7 7 0 0 0 7 7z"/></symbol>
+    <symbol id="i-zap" viewBox="0 0 24 24"><path d="M13 2 3 14h9l-1 8 10-12h-9l1-8z"/></symbol>
+    <symbol id="i-leaf" viewBox="0 0 24 24"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"/><path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"/></symbol>
+    <symbol id="i-factory" viewBox="0 0 24 24"><path d="M2 20a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V8l-7 5V8l-7 5V4a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2Z"/><path d="M17 18h1M12 18h1M7 18h1"/></symbol>
+    <symbol id="i-flame" viewBox="0 0 24 24"><path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.07-2.14-.22-4.05 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.15.43-2.29 1-3a2.5 2.5 0 0 0 2.5 2.5z"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></symbol>
+    <symbol id="i-wind" viewBox="0 0 24 24"><path d="M17.7 7.7a2.5 2.5 0 1 1 1.8 4.3H2"/><path d="M9.6 4.6A2 2 0 1 1 11 8H2"/><path d="M12.6 19.4A2 2 0 1 0 14 16H2"/></symbol>
+    <symbol id="i-dam" viewBox="0 0 24 24"><path d="M3 4h18"/><path d="M5 4v16h14V4"/><path d="M9 4v16M15 4v16"/><path d="M2 20h20"/></symbol>
+    <symbol id="i-map-pin" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></symbol>
+    <symbol id="i-file-check" viewBox="0 0 24 24"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="m9 15 2 2 4-4"/></symbol>
+    <symbol id="i-wrench" viewBox="0 0 24 24"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></symbol>
+    <symbol id="i-plug" viewBox="0 0 24 24"><path d="M12 22v-5M9 8V2M15 8V2"/><path d="M18 8v5a4 4 0 0 1-4 4h-4a4 4 0 0 1-4-4V8Z"/></symbol>
+    <symbol id="i-activity" viewBox="0 0 24 24"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></symbol>
+    <symbol id="i-user" viewBox="0 0 24 24"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></symbol>
+    <symbol id="i-hard-hat" viewBox="0 0 24 24"><path d="M2 18a1 1 0 0 0 1 1h18a1 1 0 0 0 1-1v-2a1 1 0 0 0-1-1H3a1 1 0 0 0-1 1v2z"/><path d="M10 10V5a1 1 0 0 1 1-1h2a1 1 0 0 1 1 1v5"/><path d="M4 15v-3a6 6 0 0 1 6-6M14 6a6 6 0 0 1 6 6v3"/></symbol>
+    <symbol id="i-clipboard" viewBox="0 0 24 24"><rect width="8" height="4" x="8" y="2" rx="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><path d="M12 11h4M12 16h4M8 11h.01M8 16h.01"/></symbol>
+    <symbol id="i-ruler" viewBox="0 0 24 24"><path d="M21.3 15.3a2.4 2.4 0 0 1 0 3.4l-2.6 2.6a2.4 2.4 0 0 1-3.4 0L2.7 8.7a2.41 2.41 0 0 1 0-3.4l2.6-2.6a2.41 2.41 0 0 1 3.4 0Z"/><path d="m14.5 12.5 2-2M11.5 9.5l2-2M8.5 6.5l2-2M17.5 15.5l2-2"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></symbol>
+    <symbol id="i-x" viewBox="0 0 24 24"><path d="M18 6 6 18M6 6l12 12"/></symbol>
+    <symbol id="i-arrow-right" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></symbol>
+    <symbol id="i-arrow-up" viewBox="0 0 24 24"><path d="m5 12 7-7 7 7M12 19V5"/></symbol>
+    <symbol id="i-trending" viewBox="0 0 24 24"><path d="m22 7-8.5 8.5-5-5L2 17"/><path d="M16 7h6v6"/></symbol>
+    <symbol id="i-server" viewBox="0 0 24 24"><rect width="20" height="8" x="2" y="2" rx="2"/><rect width="20" height="8" x="2" y="14" rx="2"/><path d="M6 6h.01M6 18h.01"/></symbol>
+    <symbol id="i-truck" viewBox="0 0 24 24"><path d="M14 18V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v11a1 1 0 0 0 1 1h2M15 18H9"/><path d="M19 18h2a1 1 0 0 0 1-1v-3.65a1 1 0 0 0-.22-.62l-3.48-4.35A1 1 0 0 0 17.52 8H14"/><circle cx="17" cy="18" r="2"/><circle cx="7" cy="18" r="2"/></symbol>
+    <symbol id="i-sprout" viewBox="0 0 24 24"><path d="M7 20h10M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"/></symbol>
+    <symbol id="i-bulb" viewBox="0 0 24 24"><path d="M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5"/><path d="M9 18h6M10 22h4"/></symbol>
+    <symbol id="i-gauge" viewBox="0 0 24 24"><path d="m12 14 4-4"/><path d="M3.34 19a10 10 0 1 1 17.32 0"/></symbol>
+    <symbol id="i-dollar" viewBox="0 0 24 24"><path d="M12 2v20"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></symbol>
+    <symbol id="i-thermo" viewBox="0 0 24 24"><path d="M14 4v10.54a4 4 0 1 1-4 0V4a2 2 0 0 1 4 0Z"/></symbol>
+    <symbol id="i-cloud" viewBox="0 0 24 24"><path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z"/></symbol>
+    <symbol id="i-waves" viewBox="0 0 24 24"><path d="M2 6c.6.5 1.2 1 2.5 1C7 7 7 5 9.5 5c2.6 0 2.4 2 5 2 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1"/><path d="M2 12c.6.5 1.2 1 2.5 1 2.5 0 2.5-2 5-2 2.6 0 2.4 2 5 2 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1"/><path d="M2 18c.6.5 1.2 1 2.5 1 2.5 0 2.5-2 5-2 2.6 0 2.4 2 5 2 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1"/></symbol>
+    <symbol id="i-arrow-down-line" viewBox="0 0 24 24"><path d="M12 3v14M6 11l6 6 6-6M5 21h14"/></symbol>
+    <symbol id="i-shrink" viewBox="0 0 24 24"><path d="m15 15 6 6M15 19.8V15h4.8M9 19.8V15H4.2M9 15l-6 6M15 4.2V9h4.8M15 9l6-6M9 4.2V9H4.2M9 9 3 3"/></symbol>
+    <symbol id="i-target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></symbol>
+    <symbol id="i-scale" viewBox="0 0 24 24"><path d="m16 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1ZM2 16l3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"/><path d="M7 21h10M12 3v18M3 7h2c2 0 5-1 7-2 2 1 5 2 7 2h2"/></symbol>
+    <symbol id="i-megaphone" viewBox="0 0 24 24"><path d="m3 11 18-5v12L3 14v-3z"/><path d="M11.6 16.8a3 3 0 1 1-5.8-1.6"/></symbol>
+    <symbol id="i-building" viewBox="0 0 24 24"><rect width="16" height="20" x="4" y="2" rx="2"/><path d="M9 22v-4h6v4M8 6h.01M16 6h.01M12 6h.01M12 10h.01M12 14h.01M16 10h.01M16 14h.01M8 10h.01M8 14h.01"/></symbol>
+    <symbol id="i-mountain" viewBox="0 0 24 24"><path d="m8 3 4 8 5-5 5 15H2L8 3z"/></symbol>
+    <symbol id="i-pipe" viewBox="0 0 24 24"><path d="M18 8l4 4-4 4M6 8l-4 4 4 4M2 12h20"/></symbol>
+    <symbol id="i-cog" viewBox="0 0 24 24"><path d="M12.22 2h-.44a2 2 0 0 0-2 2v.18a2 2 0 0 1-1 1.73l-.43.25a2 2 0 0 1-2 0l-.15-.08a2 2 0 0 0-2.73.73l-.22.38a2 2 0 0 0 .73 2.73l.15.1a2 2 0 0 1 1 1.72v.51a2 2 0 0 1-1 1.74l-.15.09a2 2 0 0 0-.73 2.73l.22.38a2 2 0 0 0 2.73.73l.15-.08a2 2 0 0 1 2 0l.43.25a2 2 0 0 1 1 1.73V20a2 2 0 0 0 2 2h.44a2 2 0 0 0 2-2v-.18a2 2 0 0 1 1-1.73l.43-.25a2 2 0 0 1 2 0l.15.08a2 2 0 0 0 2.73-.73l.22-.39a2 2 0 0 0-.73-2.73l-.15-.08a2 2 0 0 1-1-1.74v-.5a2 2 0 0 1 1-1.74l.15-.09a2 2 0 0 0 .73-2.73l-.22-.38a2 2 0 0 0-2.73-.73l-.15.08a2 2 0 0 1-2 0l-.43-.25a2 2 0 0 1-1-1.73V4a2 2 0 0 0-2-2z"/><circle cx="12" cy="12" r="3"/></symbol>
+    <symbol id="i-chart" viewBox="0 0 24 24"><path d="M3 3v18h18"/><path d="M18 17V9M13 17V5M8 17v-3"/></symbol>
+    <symbol id="i-code" viewBox="0 0 24 24"><path d="m16 18 6-6-6-6M8 6l-6 6 6 6"/></symbol>
+    <symbol id="i-grad" viewBox="0 0 24 24"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
+    <symbol id="i-external" viewBox="0 0 24 24"><path d="M15 3h6v6M10 14 21 3M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></symbol>
+    <symbol id="i-table" viewBox="0 0 24 24"><rect width="18" height="18" x="3" y="3" rx="2"/><path d="M3 9h18M3 15h18M12 3v18"/></symbol>
+  </svg>
+
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="Small Hydro, Big Impact: back to top">
+        <span class="brand-mark"><svg class="icon"><use href="#i-brand"/></svg></span>
+        <span class="brand-text">Small Hydro <span>Big Impact</span></span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
+        <svg class="icon icon-open"><use href="#i-menu"/></svg>
+        <svg class="icon icon-close"><use href="#i-x"/></svg>
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="Page sections">
+        <a href="#overview">Overview</a>
+        <a href="#problem">Problem</a>
+        <a href="#solution">Solution</a>
+        <a href="#plan">Plan</a>
+        <a href="#costs">Costs</a>
+        <a href="#feasibility">Feasibility</a>
+        <a href="#benefits">Benefits</a>
+        <a href="#team">Team</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <img class="hero-bg"
+           src="images/hero-micro-hydro-intake-1920.webp"
+           srcset="images/hero-micro-hydro-intake-960.webp 960w, images/hero-micro-hydro-intake-1920.webp 1920w"
+           sizes="100vw" width="1920" height="1280" fetchpriority="high"
+           alt="Water rushing down the intake channel of a small hydroelectric system on a forest stream">
+      <div class="hero-overlay" aria-hidden="true"></div>
+      <div class="container hero-content">
+        <p class="hero-eyebrow">
+          <img src="images/doe-seal.svg" width="44" height="44" alt="Seal of the U.S. Department of Energy">
+          <span>A proposal to the<br><strong>U.S. Department of Energy</strong></span>
+        </p>
+        <h1 id="hero-title">Using small hydroelectric generators to replace the burning of fossil fuels</h1>
+        <p class="hero-lead">America's streams, canals, reservoirs and water tanks hold clean energy nobody is using. Small hydro generators can capture it with infrastructure that already exists. No new dams, and nothing burned.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#plan">See the plan <svg class="icon"><use href="#i-arrow-right"/></svg></a>
+          <a class="btn btn-ghost" href="#problem">Why it matters</a>
+        </div>
+      </div>
+      <p class="hero-credit">Micro-hydro intake at Goat Haunt, Glacier National Park. Photo: National Park Service</p>
+    </section>
+
+    <!-- ============ KEY NUMBERS ============ -->
+    <section class="stats" aria-label="Key numbers">
+      <div class="container">
+        <ul class="stats-grid">
+          <li class="stat" data-reveal>
+            <span class="stat-icon stat-icon-warm"><svg class="icon"><use href="#i-flame"/></svg></span>
+            <p class="stat-value">68–73%</p>
+            <p class="stat-label">of human greenhouse gas emissions come from burning fossil fuels</p>
+          </li>
+          <li class="stat" data-reveal>
+            <span class="stat-icon stat-icon-warm"><svg class="icon"><use href="#i-trending"/></svg></span>
+            <p class="stat-value">~4×</p>
+            <p class="stat-label">more CO₂ from fossil fuels and cement in 2019 than in 1960</p>
+          </li>
+          <li class="stat" data-reveal>
+            <span class="stat-icon"><svg class="icon"><use href="#i-dollar"/></svg></span>
+            <p class="stat-value">$1K–$5K</p>
+            <p class="stat-label">estimated installed cost per kilowatt of small hydro</p>
+          </li>
+          <li class="stat" data-reveal>
+            <span class="stat-icon"><svg class="icon"><use href="#i-dam"/></svg></span>
+            <p class="stat-value">0</p>
+            <p class="stat-label">new dams needed: generators go into existing waterways</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ OVERVIEW ============ -->
+    <section class="section" id="overview" aria-labelledby="overview-title">
+      <div class="container">
+        <header class="section-head" data-reveal>
+          <p class="kicker"><svg class="icon"><use href="#i-target"/></svg> Overview &amp; background</p>
+          <h2 id="overview-title">Our energy habit is overdue for a change</h2>
+          <p class="section-lead">Since the industrial revolution, society has run on fossil fuels, and Earth's environment has paid the price. This proposal makes the case for replacing that process with hydropower, specifically <strong>small hydroelectric generators</strong>.</p>
+        </header>
+
+        <ol class="journey">
+          <li class="journey-card" data-reveal>
+            <span class="journey-tag">Then</span>
+            <span class="journey-icon"><svg class="icon"><use href="#i-factory"/></svg></span>
+            <h3>Built on burning</h3>
+            <p>Since the industrial revolution, coal, oil and natural gas have kept society running, and Earth's environment has been degrading as a result.</p>
+          </li>
+          <li class="journey-card" data-reveal>
+            <span class="journey-tag">So far</span>
+            <span class="journey-icon"><svg class="icon"><use href="#i-scale"/></svg></span>
+            <h3>Big costs, small returns</h3>
+            <p>Many renewable projects have been proposed and tried. Plenty never made a large impact because high upfront costs bought only a little energy.</p>
+          </li>
+          <li class="journey-card" data-reveal>
+            <span class="journey-tag">Proven</span>
+            <span class="journey-icon"><svg class="icon"><use href="#i-dam"/></svg></span>
+            <h3>Large hydro works, with limits</h3>
+            <p>In the U.S., large-scale hydropower is reliable. High costs, geography and environmental regulations keep it from spreading.</p>
+          </li>
+          <li class="journey-card journey-card-next" data-reveal>
+            <span class="journey-tag">Next</span>
+            <span class="journey-icon"><svg class="icon"><use href="#i-droplet"/></svg></span>
+            <h3>Go small</h3>
+            <p>Recent research scales the same idea down: small generators that bring clean energy without large setbacks or environmental risks.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============ PROBLEM ============ -->
+    <section class="section section-dark problem" id="problem" aria-labelledby="problem-title">
+      <div class="container">
+        <header class="section-head" data-reveal>
+          <p class="kicker kicker-warm"><svg class="icon"><use href="#i-flame"/></svg> Statement of problem</p>
+          <h2 id="problem-title">Burning fossil fuels heats the planet and pollutes the air</h2>
+          <p class="section-lead">Most of our energy still comes from burning coal, oil and natural gas in large power plants, and the damage to the environment has lasted for decades.</p>
+        </header>
+
+        <div class="problem-grid">
+          <figure class="photo-card photo-card-dark" data-reveal>
+            <img src="images/coal-plant-emissions-800.webp"
+                 srcset="images/coal-plant-emissions-800.webp 800w, images/coal-plant-emissions-1400.webp 1400w"
+                 sizes="(min-width: 960px) 520px, 100vw" width="800" height="600" loading="lazy"
+                 alt="Smoke from a coal-fired power plant spreading into a long dark cloud across the sky">
+            <figcaption>Emissions from a coal-fired power plant spread across the sky.</figcaption>
+          </figure>
+
+          <div class="problem-points">
+            <div class="big-number" data-reveal>
+              <span class="big-number-value">68–73%</span>
+              <span class="big-number-label">of human greenhouse gas emissions come from burning fossil fuels, and the numbers have risen every year since the 1960s.</span>
+            </div>
+            <ul class="impact-list">
+              <li data-reveal>
+                <span class="impact-icon"><svg class="icon"><use href="#i-thermo"/></svg></span>
+                <div>
+                  <h3>It traps heat</h3>
+                  <p>Carbon dioxide and nitrous oxide trap heat in the atmosphere, so Earth absorbs more heat than it can radiate back out.</p>
+                </div>
+              </li>
+              <li data-reveal>
+                <span class="impact-icon"><svg class="icon"><use href="#i-cloud"/></svg></span>
+                <div>
+                  <h3>It pollutes the air we breathe</h3>
+                  <p>The extra pollutants contaminate the air that people and animals breathe, and that pollution leads to premature deaths.</p>
+                </div>
+              </li>
+              <li data-reveal>
+                <span class="impact-icon"><svg class="icon"><use href="#i-bulb"/></svg></span>
+                <div>
+                  <h3>Everything runs on it</h3>
+                  <p>Energy is so central to daily life that most people rarely ask how it's made:</p>
+                  <ul class="mini-chips" aria-label="Everyday uses of energy">
+                    <li><svg class="icon"><use href="#i-bulb"/></svg>Electricity</li>
+                    <li><svg class="icon"><use href="#i-truck"/></svg>Transportation</li>
+                    <li><svg class="icon"><use href="#i-factory"/></svg>Manufacturing</li>
+                    <li><svg class="icon"><use href="#i-sprout"/></svg>Food production</li>
+                  </ul>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <figure class="chart-card" data-reveal aria-labelledby="co2-title">
+          <div class="chart-head">
+            <div>
+              <h3 id="co2-title">CO₂ emissions have surged since 1960</h3>
+              <p>Global CO₂ emissions by source, 1960 vs. 2019, in million tonnes (Mt). By 2019 they reached about <strong>36 billion tonnes</strong>, almost four times the 1960 level.</p>
+            </div>
+            <ul class="legend" aria-label="Legend">
+              <li><span class="key key-dot key-1960"></span>1960</li>
+              <li><span class="key key-dot key-2019"></span>2019</li>
+            </ul>
+          </div>
+          <div class="chart" id="co2-chart" role="group" aria-label="Dumbbell chart. Coal rose from 5,130 to 14,363 million tonnes; crude oil from 3,122 to 12,354; natural gas from 835 to 7,616; cement production from 158 to 1,564."></div>
+          <details class="table-view">
+            <summary><svg class="icon"><use href="#i-table"/></svg> View data as a table</summary>
+            <table>
+              <caption class="sr-only">Global CO₂ emissions by source, million tonnes</caption>
+              <thead><tr><th scope="col">Source</th><th scope="col">1960 (Mt)</th><th scope="col">2019 (Mt)</th><th scope="col">Growth</th></tr></thead>
+              <tbody>
+                <tr><th scope="row">Coal</th><td>5,130</td><td>14,363</td><td>2.8×</td></tr>
+                <tr><th scope="row">Crude oil</th><td>3,122</td><td>12,354</td><td>4.0×</td></tr>
+                <tr><th scope="row">Natural gas</th><td>835</td><td>7,616</td><td>9.1×</td></tr>
+                <tr><th scope="row">Cement production</th><td>158</td><td>1,564</td><td>9.9×</td></tr>
+              </tbody>
+            </table>
+          </details>
+          <p class="chart-source">Data: Global Carbon Project, via Facts on Climate (<a href="https://factsonclimate.org" rel="noopener">factsonclimate.org</a>), CC BY 4.0.</p>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ============ SOLUTION: OBJECTIVE & NEED ============ -->
+    <section class="section" id="solution" aria-labelledby="solution-title">
+      <div class="container">
+        <header class="section-head section-head-center" data-reveal>
+          <p class="kicker"><svg class="icon"><use href="#i-droplet"/></svg> Objective &amp; need</p>
+          <h2 id="solution-title">The solution: small hydroelectric generators</h2>
+          <p class="section-lead">Small hydroelectric generators feed safe, clean, renewable electricity into America's grid without burning anything. Our objective is to put them to work across the country.</p>
+        </header>
+
+        <ul class="objectives">
+          <li data-reveal><span class="obj-icon"><svg class="icon"><use href="#i-zap"/></svg></span><p><strong>Replace</strong> the burning of fossil fuels with hydropower from small generators</p></li>
+          <li data-reveal><span class="obj-icon"><svg class="icon"><use href="#i-scale"/></svg></span><p><strong>Weigh</strong> the benefits of a wide rollout against the possible drawbacks</p></li>
+          <li data-reveal><span class="obj-icon"><svg class="icon"><use href="#i-megaphone"/></svg></span><p><strong>Show the public</strong> that clean, renewable energy is within our reach</p></li>
+        </ul>
+
+        <h3 class="sub-head" data-reveal>Why water? How the options compare</h3>
+        <div class="compare-grid">
+          <article class="compare-card" data-reveal>
+            <span class="compare-icon compare-icon-warm"><svg class="icon"><use href="#i-flame"/></svg></span>
+            <h4>Fossil fuels</h4>
+            <ul class="pros-cons">
+              <li class="con"><svg class="icon"><use href="#i-x"/></svg>Accelerating environmental damage</li>
+              <li class="con"><svg class="icon"><use href="#i-x"/></svg>Doesn't guarantee energy security</li>
+              <li class="con"><svg class="icon"><use href="#i-x"/></svg>Leading source of greenhouse gases</li>
+            </ul>
+          </article>
+          <article class="compare-card" data-reveal>
+            <span class="compare-icon"><svg class="icon"><use href="#i-sun"/></svg><svg class="icon"><use href="#i-wind"/></svg></span>
+            <h4>Solar &amp; wind</h4>
+            <ul class="pros-cons">
+              <li class="pro"><svg class="icon"><use href="#i-check"/></svg>Clean and renewable</li>
+              <li class="con"><svg class="icon"><use href="#i-x"/></svg>Output can quickly become inconsistent</li>
+              <li class="con"><svg class="icon"><use href="#i-x"/></svg>Can't fully replace the current system</li>
+            </ul>
+          </article>
+          <article class="compare-card" data-reveal>
+            <span class="compare-icon"><svg class="icon"><use href="#i-dam"/></svg></span>
+            <h4>Large hydropower</h4>
+            <ul class="pros-cons">
+              <li class="pro"><svg class="icon"><use href="#i-check"/></svg>Proven and reliable in the U.S.</li>
+              <li class="con"><svg class="icon"><use href="#i-x"/></svg>High costs and new dams</li>
+              <li class="con"><svg class="icon"><use href="#i-x"/></svg>Limited by geography and regulations</li>
+            </ul>
+          </article>
+          <article class="compare-card compare-card-featured" data-reveal>
+            <span class="compare-badge">Our proposal</span>
+            <span class="compare-icon"><svg class="icon"><use href="#i-droplet"/></svg></span>
+            <h4>Small hydro generators</h4>
+            <ul class="pros-cons">
+              <li class="pro"><svg class="icon"><use href="#i-check"/></svg>Steady power whenever water flows</li>
+              <li class="pro"><svg class="icon"><use href="#i-check"/></svg>Fits existing waterways and infrastructure</li>
+              <li class="pro"><svg class="icon"><use href="#i-check"/></svg>Taps the unused potential of U.S. waterways</li>
+            </ul>
+          </article>
+        </div>
+
+        <aside class="doe-callout" data-reveal>
+          <img src="images/doe-seal.svg" width="72" height="72" alt="Seal of the U.S. Department of Energy" loading="lazy">
+          <p><strong>Why the Department of Energy?</strong> The U.S. Department of Energy is positioned to find a permanent, effective way to phase out carbon emissions and bring in reliable renewable energy. Small generators can turn the potential in our waterways into a stable, dependable source of clean power.</p>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ============ HOW IT WORKS ============ -->
+    <section class="section section-tint" id="how-it-works" aria-labelledby="how-title">
+      <div class="container">
+        <header class="section-head" data-reveal>
+          <p class="kicker"><svg class="icon"><use href="#i-cog"/></svg> How it works</p>
+          <h2 id="how-title">From flowing water to the power grid</h2>
+          <p class="section-lead">A small hydro generator needs three things: good water flow, some vertical drop (called <em>head</em>), and a small patch of space. Together, flow and head set how much power a site can make.</p>
+        </header>
+
+        <div class="how-grid">
+          <figure class="diagram-card" data-reveal>
+            <svg class="diagram" viewBox="0 0 800 420" role="img" aria-labelledby="diagram-title diagram-desc">
+              <title id="diagram-title">How a small hydroelectric generator works</title>
+              <desc id="diagram-desc">Water from a raised source enters an intake, drops downhill through a pipe called a penstock, and spins a turbine connected to a generator inside a small powerhouse. The water then returns to the stream, and electricity travels over power lines to homes.</desc>
+              <defs>
+                <linearGradient id="g-water" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7dd3fc"/><stop offset="1" stop-color="#0ea5e9"/></linearGradient>
+                <linearGradient id="g-land" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d6eadc"/><stop offset="1" stop-color="#bcd9c5"/></linearGradient>
+              </defs>
+              <rect width="800" height="420" fill="#f4f9fc"/>
+              <path d="M0 214 C 120 160 220 178 320 160 S 520 128 640 164 S 760 196 800 178 L800 420 L0 420Z" fill="#e7f1ea"/>
+              <path d="M0 132 L180 132 C 240 136 268 172 326 214 S 432 290 520 302 L800 306 L800 420 L0 420 Z" fill="url(#g-land)"/>
+              <path d="M180 132 C 240 136 268 172 326 214 S 432 290 520 302 L800 306" fill="none" stroke="#97c2a5" stroke-width="2"/>
+              <!-- water source -->
+              <rect x="0" y="100" width="174" height="32" fill="url(#g-water)"/>
+              <path class="ripple" d="M10 110 q8 -5 16 0 t16 0 t16 0 t16 0 t16 0 t16 0 t16 0 t16 0 t16 0" fill="none" stroke="#e0f2fe" stroke-width="2" stroke-linecap="round"/>
+              <!-- intake -->
+              <rect x="168" y="90" width="18" height="46" rx="3" fill="#94a3b8"/>
+              <path d="M173 97v32M177 97v32M181 97v32" stroke="#e2e8f0" stroke-width="1.5"/>
+              <!-- penstock -->
+              <path d="M186 120 C 246 126 274 168 332 206 S 442 280 488 284" fill="none" stroke="#475569" stroke-width="16" stroke-linecap="round"/>
+              <path class="flow" d="M186 120 C 246 126 274 168 332 206 S 442 280 488 284" fill="none" stroke="#7dd3fc" stroke-width="6" stroke-linecap="round" stroke-dasharray="10 16"/>
+              <!-- river / tailrace -->
+              <path d="M430 330 C 540 318 660 336 800 324 L800 350 C 660 360 540 342 430 352 Z" fill="url(#g-water)"/>
+              <path class="flow flow-slow" d="M446 341 C 552 330 660 346 800 337" fill="none" stroke="#e0f2fe" stroke-width="2" stroke-dasharray="6 14" stroke-linecap="round"/>
+              <path d="M556 304 v18" stroke="#38bdf8" stroke-width="8" stroke-linecap="round"/>
+              <!-- powerhouse -->
+              <rect x="470" y="238" width="132" height="68" rx="4" fill="#0c4a6e"/>
+              <path d="M462 242 L536 212 L610 242 Z" fill="#082f49"/>
+              <path d="M590 236 V214" stroke="#334155" stroke-width="3"/>
+              <g transform="translate(503 278)">
+                <circle r="18" fill="#0e7490" stroke="#e0f2fe" stroke-width="2"/>
+                <g class="turbine-blades" fill="#e0f2fe">
+                  <path d="M0 -14 L4 0 L0 14 L-4 0 Z"/><path d="M-14 0 L0 4 L14 0 L0 -4 Z"/>
+                </g>
+              </g>
+              <path d="M521 278 H540" stroke="#e0f2fe" stroke-width="4"/>
+              <rect x="540" y="262" width="48" height="32" rx="6" fill="#0369a1" stroke="#e0f2fe" stroke-width="2"/>
+              <path d="M566 268 l-6 10 h7 l-5 10" fill="none" stroke="#fde68a" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+              <!-- tower -->
+              <g stroke="#64748b" stroke-width="3" fill="none" stroke-linejoin="round" stroke-linecap="round">
+                <path d="M664 306 L680 176 L696 306"/>
+                <path d="M668 274 H692 M671 246 H689 M674 218 H686"/>
+                <path d="M668 274 L689 246 M692 274 L671 246 M671 246 L686 218 M689 246 L674 218"/>
+                <path d="M654 192 H706 M662 208 H698"/>
+              </g>
+              <!-- power lines -->
+              <path d="M590 214 Q 624 210 656 192" fill="none" stroke="#334155" stroke-width="1.5"/>
+              <path d="M704 192 Q 732 214 752 256" fill="none" stroke="#334155" stroke-width="1.5"/>
+              <path class="spark" d="M590 214 Q 624 210 656 192" fill="none" stroke="#f59e0b" stroke-width="3" stroke-dasharray="4 18" stroke-linecap="round"/>
+              <path class="spark" d="M704 192 Q 732 214 752 256" fill="none" stroke="#f59e0b" stroke-width="3" stroke-dasharray="4 18" stroke-linecap="round"/>
+              <!-- house -->
+              <g transform="translate(728 254)">
+                <path d="M-2 22 L24 2 L50 22 Z" fill="#334155"/>
+                <rect x="5" y="22" width="38" height="30" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+                <rect x="18" y="33" width="12" height="12" fill="#fbbf24"/>
+              </g>
+              <!-- head dimension -->
+              <path d="M30 278 H486" stroke="#0369a1" stroke-width="1.5" stroke-dasharray="4 6" opacity=".55"/>
+              <path d="M44 102 V276" stroke="#0369a1" stroke-width="2.5"/>
+              <path d="M37 112 L44 102 L51 112 M37 266 L44 276 L51 266" fill="none" stroke="#0369a1" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+              <text x="58" y="196" class="dim-label">HEAD</text>
+              <text x="58" y="218" class="dim-sub">vertical drop</text>
+              <!-- markers -->
+              <g class="marker" transform="translate(177 60)"><circle r="18"/><text y="7">1</text></g>
+              <g class="marker" transform="translate(282 146)"><circle r="18"/><text y="7">2</text></g>
+              <g class="marker" transform="translate(503 194)"><circle r="18"/><text y="7">3</text></g>
+              <g class="marker" transform="translate(562 194)"><circle r="18"/><text y="7">4</text></g>
+              <g class="marker" transform="translate(680 144)"><circle r="18"/><text y="7">5</text></g>
+            </svg>
+          </figure>
+
+          <ol class="how-steps">
+            <li data-reveal><span class="step-n" aria-hidden="true">1</span><div><h3>Intake</h3><p>A screened intake diverts part of the flow from a stream, canal, reservoir or tank.</p></div></li>
+            <li data-reveal><span class="step-n" aria-hidden="true">2</span><div><h3>Penstock</h3><p>A pipe carries the water downhill. The bigger the drop, the more energy the water carries.</p></div></li>
+            <li data-reveal><span class="step-n" aria-hidden="true">3</span><div><h3>Turbine</h3><p>The fast-moving water spins a turbine.</p></div></li>
+            <li data-reveal><span class="step-n" aria-hidden="true">4</span><div><h3>Generator</h3><p>The turbine's shaft turns a generator, which produces electricity.</p></div></li>
+            <li data-reveal><span class="step-n" aria-hidden="true">5</span><div><h3>Grid</h3><p>Power travels to the grid, then on to homes and businesses. The water flows back into the stream.</p></div></li>
+          </ol>
+        </div>
+
+        <ul class="requirements" aria-label="What a site needs">
+          <li data-reveal><span><svg class="icon"><use href="#i-waves"/></svg></span><div><strong>Good water flow</strong><small>A steady supply of moving water</small></div></li>
+          <li data-reveal><span><svg class="icon"><use href="#i-arrow-down-line"/></svg></span><div><strong>Vertical height</strong><small>A drop for the water to fall through</small></div></li>
+          <li data-reveal><span><svg class="icon"><use href="#i-shrink"/></svg></span><div><strong>A tiny footprint</strong><small>Fits into existing infrastructure</small></div></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ SCOPE ============ -->
+    <section class="section section-tight" id="scope" aria-labelledby="scope-title">
+      <div class="container">
+        <header class="section-head section-head-center" data-reveal>
+          <p class="kicker"><svg class="icon"><use href="#i-clipboard"/></svg> Scope</p>
+          <h2 id="scope-title">What this proposal covers</h2>
+        </header>
+        <ul class="scope-grid">
+          <li data-reveal><a href="#plan" class="scope-card"><span class="scope-icon"><svg class="icon"><use href="#i-map-pin"/></svg></span><strong>Implementation plan</strong><small>Where and how generators get installed</small></a></li>
+          <li data-reveal><a href="#costs" class="scope-card"><span class="scope-icon"><svg class="icon"><use href="#i-dollar"/></svg></span><strong>Costs</strong><small>What systems cost to build and run</small></a></li>
+          <li data-reveal><a href="#personnel" class="scope-card"><span class="scope-icon"><svg class="icon"><use href="#i-users"/></svg></span><strong>Personnel</strong><small>Who is needed on the ground</small></a></li>
+          <li data-reveal><a href="#feasibility" class="scope-card"><span class="scope-icon"><svg class="icon"><use href="#i-gauge"/></svg></span><strong>Feasibility</strong><small>Why it's practical today</small></a></li>
+          <li data-reveal><a href="#benefits" class="scope-card"><span class="scope-icon"><svg class="icon"><use href="#i-trending"/></svg></span><strong>Benefits</strong><small>What the country gains</small></a></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ PLAN ============ -->
+    <section class="section section-tint" id="plan" aria-labelledby="plan-title">
+      <div class="container">
+        <header class="section-head" data-reveal>
+          <p class="kicker"><svg class="icon"><use href="#i-map-pin"/></svg> Proposed plan</p>
+          <h2 id="plan-title">Five phases from survey to steady power</h2>
+          <p class="section-lead">The plan uses <strong>existing infrastructure</strong>. Building new infrastructure isn't cost-effective, uses more resources and harms the environment.</p>
+        </header>
+
+        <ol class="timeline">
+          <li class="phase" data-reveal>
+            <span class="phase-icon"><svg class="icon"><use href="#i-map-pin"/></svg></span>
+            <p class="phase-num">Phase 1</p>
+            <h3>Find sites</h3>
+            <p>Identify existing waterways and structures that provide the flow and height a generator needs.</p>
+          </li>
+          <li class="phase" data-reveal>
+            <span class="phase-icon"><svg class="icon"><use href="#i-file-check"/></svg></span>
+            <p class="phase-num">Phase 2</p>
+            <h3>Get permits</h3>
+            <p>Acquire permits and follow civil and local laws so every installation is fully legal.</p>
+          </li>
+          <li class="phase" data-reveal>
+            <span class="phase-icon"><svg class="icon"><use href="#i-wrench"/></svg></span>
+            <p class="phase-num">Phase 3</p>
+            <h3>Install</h3>
+            <p>Install the generators at the chosen locations.</p>
+          </li>
+          <li class="phase" data-reveal>
+            <span class="phase-icon"><svg class="icon"><use href="#i-plug"/></svg></span>
+            <p class="phase-num">Phase 4</p>
+            <h3>Connect &amp; test</h3>
+            <p>Connect to the power grid and run checks to make sure the system works as intended.</p>
+          </li>
+          <li class="phase" data-reveal>
+            <span class="phase-icon"><svg class="icon"><use href="#i-activity"/></svg></span>
+            <p class="phase-num">Phase 5</p>
+            <h3>Run &amp; maintain</h3>
+            <p>Let the water flow, then monitor and maintain each system throughout its lifespan.</p>
+          </li>
+        </ol>
+
+        <div class="sites-head" data-reveal>
+          <h3 class="sub-head">Where generators can go</h3>
+          <p>Any of these can host a generator if it has enough water flow and height.</p>
+        </div>
+        <ul class="sites-grid">
+          <li class="site-tile" data-reveal><img src="images/site-lake.webp" width="600" height="400" loading="lazy" alt="A calm mountain lake reflecting clouds"><span>Lakes</span></li>
+          <li class="site-tile" data-reveal><img src="images/site-pond.webp" width="600" height="400" loading="lazy" alt="A small pond surrounded by autumn grasses and trees"><span>Ponds</span></li>
+          <li class="site-tile" data-reveal><img src="images/site-reservoir.webp" width="600" height="400" loading="lazy" alt="Horsetooth Reservoir in Colorado seen from a rocky shoreline"><span>Reservoirs</span></li>
+          <li class="site-tile" data-reveal><img src="images/site-creek.webp" width="600" height="900" loading="lazy" alt="A forest creek with a small hydro intake and pipe"><span>Streams &amp; creeks</span></li>
+          <li class="site-tile" data-reveal><img src="images/site-river.webp" width="600" height="338" loading="lazy" alt="A turquoise river winding through a forested canyon"><span>Rivers</span></li>
+          <li class="site-tile" data-reveal><img src="images/site-canal.webp" width="600" height="400" loading="lazy" alt="A long, straight irrigation canal lined with trees"><span>Irrigation canals</span></li>
+          <li class="site-tile" data-reveal><img src="images/site-water-tank.webp" width="600" height="800" loading="lazy" alt="Aerial view of a city water tower and storage tanks"><span>Water tanks</span></li>
+          <li class="site-tile site-tile-note" data-reveal>
+            <svg class="icon"><use href="#i-building"/></svg>
+            <p><strong>Existing structures first.</strong> New infrastructure would add $20,000+ per site.</p>
+          </li>
+        </ul>
+
+        <figure class="feature-photo" data-reveal>
+          <img src="images/ouzinkie-hydro-plant-800.webp"
+               srcset="images/ouzinkie-hydro-plant-800.webp 800w, images/ouzinkie-hydro-plant-1400.webp 1400w"
+               sizes="(min-width: 960px) 600px, 100vw" width="800" height="540" loading="lazy"
+               alt="A small white hydropower plant building beside a stream in a forest in Ouzinkie, Alaska">
+          <figcaption>
+            <p class="feature-kicker">Already working in America</p>
+            <p class="feature-title">The Native Village of Ouzinkie, Alaska, has its own hydropower plant.</p>
+            <p class="feature-credit">Photo: Dennis Schroeder / NREL, U.S. Department of Energy</p>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ============ COSTS ============ -->
+    <section class="section" id="costs" aria-labelledby="costs-title">
+      <div class="container">
+        <header class="section-head" data-reveal>
+          <p class="kicker"><svg class="icon"><use href="#i-dollar"/></svg> Costs</p>
+          <h2 id="costs-title">What a system costs</h2>
+          <p class="section-lead">Cost grows with how much power a generator produces, measured in kilowatts (kW), and with the location, terrain and permits. Expect about <strong>$1,000 to $5,000 per kilowatt</strong> on average.</p>
+        </header>
+
+        <figure class="chart-card" data-reveal aria-labelledby="tier-title">
+          <div class="chart-head chart-head-split">
+            <div>
+              <h3 id="tier-title">Installed cost by system size</h3>
+              <p>Estimated cost range for each size class. Log scale: each gridline is 10× the one before it.</p>
+            </div>
+            <div class="slider-box">
+              <label for="kw-slider">Try a system size <output id="kw-out" for="kw-slider">25 kW</output></label>
+              <input type="range" id="kw-slider" min="0" max="300" step="1" value="140" aria-describedby="kw-result">
+              <div class="slider-scale" aria-hidden="true"><span>1 kW</span><span>10 kW</span><span>100 kW</span><span>1 MW</span></div>
+            </div>
+          </div>
+          <p class="kw-result" id="kw-result" aria-live="polite">A 25 kW system falls in the 5–100 kW class: about $15,000 to $500,000 installed.</p>
+          <div class="chart" id="tier-chart" role="group" aria-label="Range chart. 1 to 5 kW systems cost about $5,000 to $55,000. 5 to 100 kW systems cost about $15,000 to $500,000. 100 kW to 1 MW systems cost about $500,000 to $10 million."></div>
+          <details class="table-view">
+            <summary><svg class="icon"><use href="#i-table"/></svg> View data as a table</summary>
+            <table>
+              <caption class="sr-only">Kilowatts vs. estimated installed cost</caption>
+              <thead><tr><th scope="col">Intended output</th><th scope="col">Estimated cost range</th></tr></thead>
+              <tbody>
+                <tr><th scope="row">1 kW – 5 kW</th><td>$5,000 – $55,000</td></tr>
+                <tr><th scope="row">5 kW – 100 kW</th><td>$15,000 – $500,000</td></tr>
+                <tr><th scope="row">100 kW – 1 MW</th><td>$500,000 – $10 million</td></tr>
+              </tbody>
+            </table>
+          </details>
+        </figure>
+
+        <div class="cost-grid">
+          <figure class="chart-card" data-reveal aria-labelledby="parts-title">
+            <div class="chart-head">
+              <div>
+                <h3 id="parts-title">Where the money goes</h3>
+                <p>Typical cost range for each part of an installation.</p>
+              </div>
+            </div>
+            <div class="chart" id="parts-chart" role="group" aria-label="Range chart of component costs. Full equipment package of turbine, generator, penstock and controls: $4,000 to $60,000. Installation labor: $1,000 to $20,000. Sensors and safety controls: $500 to $15,000. Turbine and generator alone for a 5 kW system: $1,500 to $8,000. Permits and grid connection: $500 to $8,000."></div>
+            <details class="table-view">
+              <summary><svg class="icon"><use href="#i-table"/></svg> View data as a table</summary>
+              <table>
+                <caption class="sr-only">Component cost ranges</caption>
+                <thead><tr><th scope="col">Component</th><th scope="col">Cost range</th></tr></thead>
+                <tbody>
+                  <tr><th scope="row">Turbine, generator, penstock &amp; controls</th><td>$4,000 – $60,000</td></tr>
+                  <tr><th scope="row">Installation labor</th><td>$1,000 – $20,000</td></tr>
+                  <tr><th scope="row">Sensors &amp; safety controls</th><td>$500 – $15,000</td></tr>
+                  <tr><th scope="row">Turbine &amp; generator only (5 kW system)</th><td>$1,500 – $8,000</td></tr>
+                  <tr><th scope="row">Permits &amp; grid connection</th><td>$500 – $8,000</td></tr>
+                </tbody>
+              </table>
+            </details>
+          </figure>
+
+          <div class="cost-side">
+            <figure class="photo-card" data-reveal>
+              <img src="images/turbine-generator-800.webp" srcset="images/turbine-generator-800.webp 800w, images/turbine-generator-1400.webp 1400w" sizes="(min-width: 960px) 480px, 100vw" width="800" height="450" loading="lazy"
+                   alt="A hydroelectric turbine coupled to a large generator inside a power station">
+              <figcaption>The turbine and generator are the heart of every system.</figcaption>
+            </figure>
+            <div class="mini-stats">
+              <div class="mini-stat" data-reveal>
+                <p class="mini-stat-label">Yearly maintenance</p>
+                <p class="mini-stat-value">$25K–$150K</p>
+                <p class="mini-stat-text">Covers inspections, parts, routine upkeep and labor. Varies with system size.</p>
+              </div>
+              <div class="mini-stat" data-reveal>
+                <p class="mini-stat-label">Avoided by reusing sites</p>
+                <p class="mini-stat-value">$20K+</p>
+                <p class="mini-stat-text">The added cost of building new infrastructure.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="factors" data-reveal>
+          <h3>What moves the price</h3>
+          <ul class="factor-chips">
+            <li><svg class="icon"><use href="#i-waves"/></svg>Water flow rate</li>
+            <li><svg class="icon"><use href="#i-pipe"/></svg>Pipe length</li>
+            <li><svg class="icon"><use href="#i-mountain"/></svg>Terrain</li>
+            <li><svg class="icon"><use href="#i-cog"/></svg>Turbine type</li>
+            <li><svg class="icon"><use href="#i-file-check"/></svg>Permits &amp; grid connection</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PERSONNEL ============ -->
+    <section class="section section-tint" id="personnel" aria-labelledby="personnel-title">
+      <div class="container personnel-grid">
+        <div>
+          <header class="section-head" data-reveal>
+            <p class="kicker"><svg class="icon"><use href="#i-users"/></svg> Personnel</p>
+            <h2 id="personnel-title">The people who make it run</h2>
+            <p class="section-lead">Each installation needs a small, skilled team, from first site visit through years of operation.</p>
+          </header>
+          <ol class="role-list">
+            <li data-reveal><span class="role-icon"><svg class="icon"><use href="#i-ruler"/></svg></span><div><h3>Engineers</h3><p>Evaluate each site and plan the infrastructure and technology it needs.</p></div></li>
+            <li data-reveal><span class="role-icon"><svg class="icon"><use href="#i-clipboard"/></svg></span><div><h3>Project manager</h3><p>Works on site to oversee installation and implementation.</p></div></li>
+            <li data-reveal><span class="role-icon"><svg class="icon"><use href="#i-hard-hat"/></svg></span><div><h3>Installation crew</h3><p>Assembles the equipment safely and efficiently.</p></div></li>
+            <li data-reveal><span class="role-icon"><svg class="icon"><use href="#i-wrench"/></svg></span><div><h3>Maintenance technicians</h3><p>Run routine inspections and keep power generation going for the long term.</p></div></li>
+          </ol>
+        </div>
+        <figure class="photo-card photo-card-tall" data-reveal>
+          <img src="images/hydro-technicians-800.webp"
+               srcset="images/hydro-technicians-800.webp 800w, images/hydro-technicians-1400.webp 1400w"
+               sizes="(min-width: 960px) 520px, 100vw" width="800" height="534" loading="lazy"
+               alt="Two people inside a small hydropower plant, next to the generator and its control panels">
+          <figcaption>Inside the hydropower plant in Ouzinkie, Alaska. Photo: Dennis Schroeder / NREL, U.S. DOE</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ============ FEASIBILITY ============ -->
+    <section class="section" id="feasibility" aria-labelledby="feasibility-title">
+      <div class="container">
+        <header class="section-head" data-reveal>
+          <p class="kicker"><svg class="icon"><use href="#i-gauge"/></svg> Feasibility</p>
+          <h2 id="feasibility-title">Practical, affordable and ready now</h2>
+          <p class="section-lead">Small hydroelectric generators are economically and materially viable. They fit into existing infrastructure, cost little to install and need minimal maintenance over the years.</p>
+        </header>
+
+        <div class="versus">
+          <article class="versus-card" data-reveal>
+            <img src="images/hoover-dam-800.webp" srcset="images/hoover-dam-800.webp 800w, images/hoover-dam-1400.webp 1400w" sizes="(min-width: 960px) 540px, 100vw" width="800" height="533" loading="lazy"
+                 alt="The massive concrete wall of Hoover Dam in a desert canyon, with transmission towers">
+            <div class="versus-body">
+              <p class="versus-tag">Large hydropower</p>
+              <ul class="pros-cons">
+                <li class="con"><svg class="icon"><use href="#i-x"/></svg>Dams waterways or digs out new areas</li>
+                <li class="con"><svg class="icon"><use href="#i-x"/></svg>Expensive to build, with costly materials</li>
+                <li class="con"><svg class="icon"><use href="#i-x"/></svg>Large footprint on the landscape</li>
+              </ul>
+            </div>
+          </article>
+          <div class="versus-vs" aria-hidden="true">vs</div>
+          <article class="versus-card versus-card-good" data-reveal>
+            <img src="images/penstock-creek-800.webp" srcset="images/penstock-creek-800.webp 800w, images/penstock-creek-1400.webp 1400w" sizes="(min-width: 960px) 540px, 100vw" width="800" height="533" loading="lazy"
+                 alt="A small hydro pipe running along a mossy forest stream">
+            <div class="versus-body">
+              <p class="versus-tag">Small hydro generators</p>
+              <ul class="pros-cons">
+                <li class="pro"><svg class="icon"><use href="#i-check"/></svg>Added to infrastructure that already exists</li>
+                <li class="pro"><svg class="icon"><use href="#i-check"/></svg>Low installation cost, minimal maintenance</li>
+                <li class="pro"><svg class="icon"><use href="#i-check"/></svg>Tiny, out of the way and environmentally friendly</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+
+        <ul class="feas-grid">
+          <li data-reveal><span class="feas-icon"><svg class="icon"><use href="#i-dollar"/></svg></span><h3>Economically viable</h3><p>Low-cost installation and very little maintenance over the years.</p></li>
+          <li data-reveal><span class="feas-icon"><svg class="icon"><use href="#i-building"/></svg></span><h3>Materially viable</h3><p>Fits into very small spots in existing infrastructure, as long as the site meets the specifications.</p></li>
+          <li data-reveal><span class="feas-icon"><svg class="icon"><use href="#i-zap"/></svg></span><h3>Grid relief</h3><p>Makes a real difference for an electric grid that is already under stress.</p></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ BENEFITS ============ -->
+    <section class="section section-dark benefits" id="benefits" aria-labelledby="benefits-title">
+      <div class="benefits-bg" aria-hidden="true">
+        <img src="images/transmission-lines-1400.webp" srcset="images/transmission-lines-800.webp 800w, images/transmission-lines-1400.webp 1400w" sizes="100vw" width="1400" height="933" loading="lazy" alt="">
+      </div>
+      <div class="container">
+        <header class="section-head" data-reveal>
+          <p class="kicker kicker-light"><svg class="icon"><use href="#i-trending"/></svg> Benefits</p>
+          <h2 id="benefits-title">Clean power for a grid under strain</h2>
+          <p class="section-lead">America's electric grid is struggling to keep up. Demand rises year after year, and new data centers keep adding to the load. More coal, gas or oil plants would do more harm than good.</p>
+        </header>
+
+        <div class="benefits-layout">
+          <figure class="photo-card photo-card-dark" data-reveal>
+            <img src="images/data-center-800.webp" srcset="images/data-center-800.webp 800w, images/data-center-1400.webp 1400w" sizes="(min-width: 960px) 440px, 100vw" width="800" height="531" loading="lazy"
+                 alt="Rows of server racks glowing blue inside a data center">
+            <figcaption><svg class="icon"><use href="#i-server"/></svg> Data centers keep pushing electricity demand higher.</figcaption>
+          </figure>
+          <ul class="benefit-grid">
+            <li data-reveal><span class="benefit-icon"><svg class="icon"><use href="#i-shield"/></svg></span><h3>Safe</h3><p>No combustion and no fuel to burn.</p></li>
+            <li data-reveal><span class="benefit-icon"><svg class="icon"><use href="#i-dollar"/></svg></span><h3>Cost-efficient</h3><p>A strong return in power for what it costs.</p></li>
+            <li data-reveal><span class="benefit-icon"><svg class="icon"><use href="#i-zap"/></svg></span><h3>Power-efficient</h3><p>Turns water that's already moving into electricity.</p></li>
+            <li data-reveal><span class="benefit-icon"><svg class="icon"><use href="#i-wrench"/></svg></span><h3>Easy to install</h3><p>Simple to set up and easy to take care of.</p></li>
+            <li data-reveal><span class="benefit-icon"><svg class="icon"><use href="#i-leaf"/></svg></span><h3>Good for the planet</h3><p>Clean, renewable power with nothing burned.</p></li>
+            <li data-reveal><span class="benefit-icon"><svg class="icon"><use href="#i-building"/></svg></span><h3>Reuses what we have</h3><p>Puts existing waterways and structures to work.</p></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONCLUSION ============ -->
+    <section class="section" id="conclusion" aria-labelledby="conclusion-title">
+      <div class="container">
+        <div class="cta-card" data-reveal>
+          <div class="cta-seal">
+            <img src="images/doe-seal.svg" width="160" height="160" loading="lazy" alt="Seal of the U.S. Department of Energy">
+          </div>
+          <div class="cta-body">
+            <p class="kicker kicker-light"><svg class="icon"><use href="#i-megaphone"/></svg> Conclusion</p>
+            <h2 id="conclusion-title">Our recommendation to the U.S. Department of Energy</h2>
+            <p class="cta-lead">Support the search for suitable sites and the installation of small hydroelectric generators across the country.</p>
+            <ul class="outcomes">
+              <li><svg class="icon"><use href="#i-activity"/></svg>Ease the strain on the grid</li>
+              <li><svg class="icon"><use href="#i-cloud"/></svg>Cut carbon emissions</li>
+              <li><svg class="icon"><use href="#i-megaphone"/></svg>Show the public clean energy is within reach</li>
+            </ul>
+          </div>
+        </div>
+
+        <ul class="recap">
+          <li data-reveal>
+            <span class="recap-icon"><svg class="icon"><use href="#i-sun"/></svg></span>
+            <h3>Unlike solar and wind</h3>
+            <p>Small hydro produces steady power as long as water is flowing.</p>
+          </li>
+          <li data-reveal>
+            <span class="recap-icon"><svg class="icon"><use href="#i-dam"/></svg></span>
+            <h3>Unlike large hydropower</h3>
+            <p>No new dams to build and no new sites to dig out.</p>
+          </li>
+          <li data-reveal>
+            <span class="recap-icon"><svg class="icon"><use href="#i-dollar"/></svg></span>
+            <h3>About $1,000–$5,000 per kW</h3>
+            <p>Placed in rivers, reservoirs, irrigation canals and water tanks.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ TEAM ============ -->
+    <section class="section section-tint" id="team" aria-labelledby="team-title">
+      <div class="container">
+        <header class="section-head section-head-center" data-reveal>
+          <p class="kicker"><svg class="icon"><use href="#i-users"/></svg> The team</p>
+          <h2 id="team-title">Meet the proposal team</h2>
+        </header>
+        <ul class="team-grid">
+          <li class="team-card" data-reveal>
+            <div class="avatar" aria-hidden="true">
+              <svg class="icon avatar-user"><use href="#i-user"/></svg>
+              <span class="avatar-badge"><svg class="icon"><use href="#i-leaf"/></svg></span>
+            </div>
+            <h3>Mia Moya Mora</h3>
+            <p class="team-role">Environmental Research Lead</p>
+            <p class="team-major"><svg class="icon"><use href="#i-grad"/></svg> Animal Science</p>
+            <p class="team-focus">Background research, the problem and the project's scope</p>
+          </li>
+          <li class="team-card" data-reveal>
+            <div class="avatar" aria-hidden="true">
+              <svg class="icon avatar-user"><use href="#i-user"/></svg>
+              <span class="avatar-badge"><svg class="icon"><use href="#i-chart"/></svg></span>
+            </div>
+            <h3>Bobby Keck</h3>
+            <p class="team-role">Implementation &amp; Cost Planning Lead</p>
+            <p class="team-major"><svg class="icon"><use href="#i-grad"/></svg> Data Science</p>
+            <p class="team-focus">Rollout phases, cost estimates and staffing</p>
+          </li>
+          <li class="team-card" data-reveal>
+            <div class="avatar" aria-hidden="true">
+              <svg class="icon avatar-user"><use href="#i-user"/></svg>
+              <span class="avatar-badge"><svg class="icon"><use href="#i-code"/></svg></span>
+            </div>
+            <h3>Artem Nebel</h3>
+            <p class="team-role">Feasibility &amp; Impact Analyst</p>
+            <p class="team-major"><svg class="icon"><use href="#i-grad"/></svg> Computer Science</p>
+            <p class="team-focus">Technical feasibility and benefits to the grid</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a class="brand brand-light" href="#top">
+            <span class="brand-mark"><svg class="icon"><use href="#i-brand"/></svg></span>
+            <span class="brand-text">Small Hydro <span>Big Impact</span></span>
+          </a>
+          <p>A student proposal for ENG 202C, addressed to the U.S. Department of Energy.</p>
+        </div>
+        <a class="to-top" href="#top"><svg class="icon"><use href="#i-arrow-up"/></svg> Back to top</a>
+      </div>
+
+      <p class="disclaimer">This site presents a student project. It is not affiliated with, sponsored by, or endorsed by the U.S. Department of Energy. The DOE seal appears only to identify the proposal's intended recipient.</p>
+
+      <details class="credits">
+        <summary>Sources &amp; image credits</summary>
+        <div class="credits-body">
+          <h3>Data</h3>
+          <ul>
+            <li>CO₂ emissions by source, 1960–2019: Global Carbon Project, via <a href="https://factsonclimate.org/fossil-fuels-emissions" rel="noopener">Facts on Climate</a> (CC BY 4.0).</li>
+          </ul>
+          <h3>Images (via Wikimedia Commons)</h3>
+          <ul>
+            <li>Micro-hydro intake and penstock, Goat Haunt, Glacier National Park: <a href="https://commons.wikimedia.org/wiki/File:Micro-Hydro_System_at_Goat_Haunt_(53013802020).jpg" rel="noopener">GlacierNPS</a>, public domain (3 photos)</li>
+            <li>Coal-fired power plant emissions: <a href="https://commons.wikimedia.org/wiki/File:Coal-Fired_Power_Plant_Emissions_Obscuring_Solar_Radiation.jpg" rel="noopener">PlainVector</a>, CC0</li>
+            <li>Ouzinkie, Alaska hydropower plant (2 photos): <a href="https://commons.wikimedia.org/wiki/File:Kodiak,_Alaska_(28771221818).jpg" rel="noopener">Dennis Schroeder / NREL, U.S. Department of Energy</a>, public domain</li>
+            <li>Hoover Dam: <a href="https://commons.wikimedia.org/wiki/File:Hoover_Dam,_Nevada_(Arizona-Nevada,_USA)_--_2012_--_6099.jpg" rel="noopener">Dietmar Rabich</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="noopener">CC BY-SA 4.0</a></li>
+            <li>Transmission lines at sunset: <a href="https://commons.wikimedia.org/wiki/File:Transmission_Lines_at_Sunset.jpg" rel="noopener">Kkiefuik</a>, <a href="https://creativecommons.org/licenses/by/4.0" rel="noopener">CC BY 4.0</a></li>
+            <li>Data center: <a href="https://commons.wikimedia.org/wiki/File:BalticServers_data_center.jpg" rel="noopener">BalticServers.com</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0" rel="noopener">CC BY-SA 3.0</a></li>
+            <li>Turbine and generator: <a href="https://commons.wikimedia.org/wiki/File:Wan_hydro_project_generator_turbine.jpg" rel="noopener">Ajits19</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="noopener">CC BY-SA 4.0</a></li>
+            <li>Irrigation canal: <a href="https://commons.wikimedia.org/wiki/File:Dalbeg%27s_Irrigation_Canal_System,_2010.jpg" rel="noopener">Richard Riley</a>, <a href="https://creativecommons.org/licenses/by/2.0" rel="noopener">CC BY 2.0</a></li>
+            <li>Lake: <a href="https://commons.wikimedia.org/wiki/File:Pond_over_a_lake_(Unsplash).jpg" rel="noopener">Koen Rayer</a>; pond: <a href="https://commons.wikimedia.org/wiki/File:Autumn_pond_(Unsplash).jpg" rel="noopener">Jevgenij Voronov</a>; reservoir: <a href="https://commons.wikimedia.org/wiki/File:Horsetooth_Reservoir,_United_States_(Unsplash).jpg" rel="noopener">Brennan Burling</a>; river: <a href="https://commons.wikimedia.org/wiki/File:Small_turquoise_river_(Unsplash).jpg" rel="noopener">Steve Carter</a>; water tower: <a href="https://commons.wikimedia.org/wiki/File:City_of_Allen_Water_Tower_and_Storage.jpg" rel="noopener">DronePhotographer</a>. All CC0</li>
+            <li>Seal of the U.S. Department of Energy: <a href="https://commons.wikimedia.org/wiki/File:Seal_of_the_United_States_Department_of_Energy.svg" rel="noopener">Wikimedia Commons</a>, public domain (U.S. government work)</li>
+          </ul>
+          <p>Photos were resized for the web. Icons are in the style of Lucide (ISC license).</p>
+        </div>
+      </details>
+
+      <p class="copyright">© 2026 Mia Moya, Bobby Keck &amp; Artem Nebel</p>
+    </div>
+  </footer>
+</body>
+</html>
